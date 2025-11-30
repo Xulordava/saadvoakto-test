@@ -1,0 +1,106 @@
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #004d40;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.question-box {
+  margin-bottom: 30px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: #fff;
+}
+
+.question-box h3 {
+  color: #004d40;
+  margin-top: 0;
+}
+
+.option-label {
+  display: block;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border: 1px solid #eee;
+}
+
+.option-label:hover {
+  background-color: #e6f7f0;
+}
+
+.explanation {
+  margin-top: 10px;
+  padding: 10px;
+  border-left: 5px solid #00796b;
+  background-color: #f1f8e9;
+  font-size: 0.9em;
+  display: none; /* თავიდან დამალული */
+}
+
+/* ფერები პასუხების შემოწმების შემდეგ */
+.correct {
+  background-color: #4caf50; /* მწვანე */
+  color: white;
+  font-weight: bold;
+}
+
+.incorrect {
+  background-color: #f44336; /* წითელი */
+  color: white;
+  font-weight: bold;
+}
+
+.show-explanation .explanation {
+  display: block;
+}
+
+/* ღილაკი და შედეგები */
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+#submit-btn {
+  padding: 12px 25px;
+  font-size: 1.1em;
+  background-color: #00796b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#submit-btn:hover {
+  background-color: #004d40;
+}
+
+#results {
+  margin-top: 20px;
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #004d40;
+}
